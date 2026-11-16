@@ -13,3 +13,5 @@ CLAUDE.local.md
 # BMAD — sorties générées (planning/implementation artifacts), pas du
 # contenu source ; _bmad/ (le moteur) reste versionné à part.
 _bmad-output/
+# guard_perimetres_actifs runtime registry, lock and temp files (story 19.50)
+.claude/orchestration/perimetres_actifs.json*
