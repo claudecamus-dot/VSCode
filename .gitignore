@@ -15,3 +15,6 @@ CLAUDE.local.md
 _bmad-output/
 # guard_perimetres_actifs runtime registry, lock and temp files (story 19.50)
 .claude/orchestration/perimetres_actifs.json*
+# GMAH runtime state (guard captures; gravite state, as at the hub; story 14.13)
+.claude/supervision/captures_gardes.jsonl
+.claude/orchestration/gravite/

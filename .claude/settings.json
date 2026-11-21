@@ -123,6 +123,15 @@
             "timeout": 20
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py \"$CLAUDE_PROJECT_DIR/.claude/hooks/provenance_gmah_cible.py\"",
+            "timeout": 30
+          }
+        ]
       }
     ],
     "PostToolUse": [
@@ -136,11 +145,26 @@
             "statusMessage": "Journal usage agents..."
           }
         ]
+      },
+      {
+        "matcher": "Agent|Task|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py \"$CLAUDE_PROJECT_DIR/.claude/hooks/gmah_collecte.py\"",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "SubagentStop": [
       {
         "hooks": [
+          {
+            "type": "command",
+            "command": "py \"$CLAUDE_PROJECT_DIR/.claude/hooks/gmah_collecte.py\"",
+            "timeout": 10
+          },
           {
             "type": "command",
             "command": "py \"$CLAUDE_PROJECT_DIR/.claude/hooks/liberer_perimetres.py\"",
