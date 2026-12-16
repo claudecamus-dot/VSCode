@@ -1,0 +1,6 @@
+{
+ "prudence": [],
+ "verifications_oubliees": [
+  "revue-increment jamais invoquee malgre le rappel SessionStart -> l'inserer d'office en etape terminale des plans de dev"
+ ]
+}

@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-06
+updated: 2026-12-15
 generated-by: .claude/supervision/scan_transcripts.py (superviseur d'agents, étage 1)
 ---
 
@@ -8,7 +8,7 @@ generated-by: .claude/supervision/scan_transcripts.py (superviseur d'agents, ét
 > ⚠️ **Page générée automatiquement** (hook SessionStart → `.claude/supervision/scan_transcripts.py`).
 > **Ne pas éditer à la main** — toute modification serait écrasée au prochain scan.
 
-Dernier scan : 2026-12-06T17:59:02+01:00 · **4 sessions** (transcripts) · **17** invocations de skills · **18** lancements de sous-agents.
+Dernier scan : 2026-12-12T21:51:50+01:00 · **4 sessions** (transcripts) · **17** invocations de skills · **18** lancements de sous-agents.
 
 ## Skills — usage réel
 

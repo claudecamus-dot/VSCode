@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:59:02+01:00",
+ "generated": "2026-12-15T12:55:20+01:00",
  "eprouves": [
   "(defaut)",
   "agent-orchestrator",
@@ -202,7 +202,15 @@
    "runs_fortes_reprises": 0
   }
  },
+ "reprises_non_imputables": 0,
  "prudence": [],
+ "prudence_reprises": {
+  "agents_mesurables": 3,
+  "mediane": null,
+  "mad": null,
+  "seuil": null,
+  "raison_vide": "3 agent(s) mesurable(s) (>= 5 runs) < 5 : médiane flotte non significative"
+ },
  "trous_catalogue": [],
  "diagnostic_a_jour": false,
  "arbitrages": [
